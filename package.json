@@ -1,0 +1,12 @@
+{
+  "name": "hellowrld",
+  "version": "1.0.0",
+  "description": "我的第一个AI开发的网站",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["nodejs", "http", "helloworld"],
+  "author": "常立杭",
+  "license": "MIT"
+}
